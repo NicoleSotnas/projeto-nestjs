@@ -13,6 +13,7 @@ import { CreateUsuarioDto } from './dto/create-usuario.dto.js';
 import { UpdateUsuarioDto } from './dto/update-usuario.dto.js';
 import { ValidarUsuarioDto } from './dto/validar-usuario.dto.js';
 
+
 @ApiTags('usuarios')
 @Controller('usuarios')
 export class UsuariosController {
